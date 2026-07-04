@@ -1,0 +1,1 @@
+# containerized the application with docker compose and docker init
